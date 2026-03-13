@@ -1,0 +1,54 @@
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #CDB4FF; /* changed */
+  border-radius: 5px;
+  background-color: #ffffff; /* added */
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #5E548E; /* soft lilac heading */
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #CFF5EA; /* changed */
+  border-radius: 3px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #20B2AA; /* light seagreen */
+}
+
+button {
+  background: linear-gradient(135deg, #CDB4FF, #20B2AA); /* changed */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9; /* smoother hover */
+}

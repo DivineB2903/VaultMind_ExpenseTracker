@@ -1,0 +1,1 @@
+CREATE DATABASE vaultmind_db;

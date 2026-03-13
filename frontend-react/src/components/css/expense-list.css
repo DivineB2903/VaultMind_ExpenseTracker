@@ -1,0 +1,29 @@
+.expense-list {
+  margin: 0 auto;
+  width: 80%;
+  border-collapse: collapse;
+}
+
+table {
+  width: 100%;
+  border: 1px solid #CDB4FF; /* changed */
+  border-radius: 4px;
+  background-color: #ffffff; /* added */
+}
+
+th, td {
+  padding: 8px;
+  border: 1px solid #CFF5EA; /* changed */
+}
+
+th {
+  text-align: left;
+  background: linear-gradient(135deg, #CDB4FF, #20B2AA); /* added */
+  color: white; /* added */
+}
+
+@media only screen and (max-width: 600px) {
+  .expense-list {
+    width: 95%;
+  }
+}

@@ -1,0 +1,38 @@
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #CDB4FF, #20B2AA); /* changed */
+  border-bottom: 1px solid #CDB4FF; /* changed */
+}
+
+.navBar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.navBar a {
+  text-decoration: none;
+  color: white; /* changed */
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+}
+
+.navBar a.active {
+  color: #ffffff; /* changed */
+  border-bottom: 2px solid white; /* added subtle highlight */
+}
+
+.title-home {
+  font-size: 1.2rem;
+}
+
+.title-login {
+  background-color: #5E548E; /* soft lilac accent */
+  color: #fff;
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
+  text-align: center;
+}
